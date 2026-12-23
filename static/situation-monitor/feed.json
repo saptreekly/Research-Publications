@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-23T03:30Z",
-  "updated_label": "23 Dec 2026 · 03:30Z",
+  "updated_at": "2026-12-23T10:48Z",
+  "updated_label": "23 Dec 2026 · 10:48Z",
   "categories": [
     {
       "id": "nz-pacific",
       "label": "NZ & Pacific",
-      "count": 28
+      "count": 30
     },
     {
       "id": "apac-security",
       "label": "APAC Security",
-      "count": 75
+      "count": 83
     },
     {
       "id": "cyber",
       "label": "Cyber",
-      "count": 29
+      "count": 21
     },
     {
       "id": "global",
       "label": "Global",
-      "count": 28
+      "count": 26
     },
     {
       "id": "osint",
@@ -88,9 +88,9 @@
       "name": "USNI News",
       "category": "apac-security",
       "url": "https://news.usni.org/feed",
-      "item_count": 0,
-      "status": "error",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "item_count": 15,
+      "status": "ok",
+      "error": null
     },
     {
       "id": "bbc-world",
@@ -176,103 +176,13 @@
   ],
   "items": [
     {
-      "id": "4a1fca809eb996be",
-      "title": "AirCalin's new long-haul aircraft arrives in New Caledonia",
-      "summary": "The latest addition to the fleet of New Caledonia's national carrier AirCalin has arrived",
-      "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
-      "published_at": "2026-12-23T03:23:32Z",
-      "published_label": "23 Dec 2026 · 03:23Z",
-      "age_label": "6m ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 30,
-      "cluster_key": "aircalins new longhaul aircraft arrives in new caledonia"
-    },
-    {
-      "id": "e0a3ff3573d17639",
-      "title": "Peng Liyuan’s fashion soft power, cultural diplomacy: Chinese first lady’s year in spotlight",
-      "summary": "Catch up on some of SCMP’s biggest stories about Peng Liyuan and China-US relations. If you would like to see more of our reporting, please consider subscribing. 1. How Chinese first lady Peng Liyuan is a symbol of China’s fashion soft power Chinese first lady Peng Liyuan has lo…",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight",
-      "published_at": "2026-12-23T03:20:08Z",
-      "published_label": "23 Dec 2026 · 03:20Z",
-      "age_label": "10m ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 30,
-      "cluster_key": "peng liyuans fashion soft power cultural diplomacy chinese first ladys year in spotlight"
-    },
-    {
-      "id": "b44f44edf4ae9038",
-      "title": "Nearly 100 Auckland drivers pinged for drink-driving in police operation",
-      "summary": "Police breath tested close to 33,000 motorists over six days in South Auckland.",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3320937/nearly-100-auckland-drivers-pinged-for-drink-driving-in-police-operation",
-      "published_at": "2026-12-23T03:18:22Z",
-      "published_label": "23 Dec 2026 · 03:18Z",
-      "age_label": "12m ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "nz"
-      ],
-      "priority": 30,
-      "cluster_key": "nearly 100 auckland drivers pinged for drinkdriving in police operation"
-    },
-    {
-      "id": "6e570fba97af30d1",
-      "title": "Auckland councillors vote to censure Mayor Wayne Brown",
-      "summary": "That includes requesting he undertakes coaching that he pays for, specifically tailored to addressing the conduct he exhibited on 15 December, and preventing it from happening again.",
-      "url": "https://www.rnz.co.nz/news/regions_auckland/3315086/auckland-councillors-vote-to-censure-mayor-wayne-brown",
-      "published_at": "2026-12-23T03:10:04Z",
-      "published_label": "23 Dec 2026 · 03:10Z",
-      "age_label": "20m ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "nz"
-      ],
-      "priority": 30,
-      "cluster_key": "auckland councillors vote to censure mayor wayne brown"
-    },
-    {
-      "id": "35905f477d573999",
-      "title": "Hong Kong club hit by merger row halts new perpetual memberships, fixes resale fee",
-      "summary": "A prestigious Hong Kong sports club embroiled in controversy this summer has changed tack, pausing sales of new perpetual memberships while offering to help existing members resell theirs for a fixed fee, the South China Morning Post has learned. According to an email that the H…",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379057/hong-kong-club-hit-merger-row-halts-new-perpetual-memberships-fixes-resale-fee",
-      "published_at": "2026-12-23T03:00:16Z",
-      "published_label": "23 Dec 2026 · 03:00Z",
-      "age_label": "30m ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 30,
-      "cluster_key": "hong kong club hit by merger row halts new perpetual memberships fixes resale fee"
-    },
-    {
-      "id": "eb5b1de50a8fcfc8",
-      "title": "5am meetings, 20-hour days? Indonesia debates new VP’s work schedule",
-      "summary": "Indonesia’s new vice-president thinks civil servants should ideally work 15 hours a day, perhaps even 20, and says that should be “easy”. But Andi Amran Sulaiman’s enthusiasm for break-of-dawn meetings and middle-of-the-night phone calls has ignited a debate in the Southeast Asi…",
-      "url": "https://www.scmp.com/week-asia/people/article/3379028/5am-meetings-20-hour-days-indonesia-debates-new-vps-work-schedule",
-      "published_at": "2026-12-23T03:00:13Z",
-      "published_label": "23 Dec 2026 · 03:00Z",
-      "age_label": "30m ago",
+      "id": "2ba6b2dae65a65fe",
+      "title": "Malaysia’s Khaled to quit cabinet despite Anwar’s direct overtures about deputy PM job",
+      "summary": "Malaysia’s defence chief Mohamed Khaled Nordin has said he will tender his resignation on Thursday, despite repeated overtures from Prime Minister Anwar Ibrahim to make him his deputy. Khaled’s decision deals a blow to Anwar’s efforts to retain senior figures from the Malay nati…",
+      "url": "https://www.scmp.com/week-asia/people/article/3379139/malaysias-khaled-quit-cabinet-despite-anwars-direct-overtures-about-deputy-pm-job",
+      "published_at": "2026-12-23T10:20:43Z",
+      "published_label": "23 Dec 2026 · 10:20Z",
+      "age_label": "27m ago",
       "source_id": "scmp",
       "source_name": "South China Morning Post",
       "source_kind": "rss",
@@ -281,7 +191,683 @@
         "se-asia"
       ],
       "priority": 30,
-      "cluster_key": "5am meetings 20hour days indonesia debates new vps work schedule"
+      "cluster_key": "malaysias khaled to quit cabinet despite anwars direct overtures about deputy pm job"
+    },
+    {
+      "id": "7dd01374cb798d67",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T10:15:38Z",
+      "published_label": "23 Dec 2026 · 10:15Z",
+      "age_label": "32m ago",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "source_kind": "rss",
+      "category": "global",
+      "regions": [
+        "europe",
+        "russia"
+      ],
+      "priority": 30,
+      "cluster_key": "russian strikes kill at least 10 in ukraine on eve of christmas ceasefire"
+    },
+    {
+      "id": "3cf31e3e9ed7f46c",
+      "title": "Hong Kong’s Cathay Pacific to further cut fuel surcharges by 18% from January 1",
+      "summary": "Hong Kong’s flagship carrier Cathay Pacific Airways will cut its fuel surcharges on international routes by about 18 per cent from January 1, following a reduction of up to 30 per cent last week. The airline announced on Wednesday that the cut would apply to all routes except th…",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1",
+      "published_at": "2026-12-23T10:01:53Z",
+      "published_label": "23 Dec 2026 · 10:01Z",
+      "age_label": "46m ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "pacific"
+      ],
+      "priority": 30,
+      "cluster_key": "hong kongs cathay pacific to further cut fuel surcharges by 18 from january 1"
+    },
+    {
+      "id": "b83e64452d1682f6",
+      "title": "Brazil finally says sorry to 9 Chinese citizens jailed and tortured in 1964 coup",
+      "summary": "Brazil has officially apologised to nine Chinese citizens and their families who were persecuted under its former military regime, closing a painful chapter in Beijing–Brasilia relations after more than six decades. Brazil’s Superior Military Court and Ministry of Justice and Pu…",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379085/brazil-finally-says-sorry-9-chinese-citizens-jailed-and-tortured-1964-coup",
+      "published_at": "2026-12-23T10:00:10Z",
+      "published_label": "23 Dec 2026 · 10:00Z",
+      "age_label": "47m ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "china"
+      ],
+      "priority": 48,
+      "cluster_key": "brazil finally says sorry to 9 chinese citizens jailed and tortured in 1964 coup"
+    },
+    {
+      "id": "c19e72d735c8e28b",
+      "title": "Workplace deaths fall by a fifth but families struggle to get compensation: group",
+      "summary": "The number of workplace deaths in Hong Kong this year fell by a fifth to 100, according to a labour rights group, which said families of victims were struggling to claim work-related compensation. The Association for the Rights of Industrial Accident Victims said on Wednesday th…",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379132/workplace-deaths-fall-fifth-families-struggle-get-compensation-group",
+      "published_at": "2026-12-23T09:58:12Z",
+      "published_label": "23 Dec 2026 · 09:58Z",
+      "age_label": "49m ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 30,
+      "cluster_key": "workplace deaths fall by a fifth but families struggle to get compensation group"
+    },
+    {
+      "id": "95185f70d246343a",
+      "title": "Some Thais deceived into fighting for Russia, others volunteered: foreign minister",
+      "summary": "Thailand’s foreign minister said on Wednesday that some Thais were deceived into joining the Russian military, but others “went voluntarily” to fight against Ukraine. Russia is increasingly turning to recruits from across Africa, Asia and Latin America to power its war machine,…",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
+      "published_at": "2026-12-23T09:47:34Z",
+      "published_label": "23 Dec 2026 · 09:47Z",
+      "age_label": "1h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia",
+        "europe",
+        "africa",
+        "russia"
+      ],
+      "priority": 20,
+      "cluster_key": "some thais deceived into fighting for russia others volunteered foreign minister"
+    },
+    {
+      "id": "e5e168ced3b7e163",
+      "title": "Bus catches fire in Christchurch",
+      "summary": "Canterbury Regional Council said there were no passengers on board at the time.",
+      "url": "https://www.rnz.co.nz/news/emergency/3325882/bus-catches-fire-in-christchurch",
+      "published_at": "2026-12-23T09:34:50Z",
+      "published_label": "23 Dec 2026 · 09:34Z",
+      "age_label": "1h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 20,
+      "cluster_key": "bus catches fire in christchurch"
+    },
+    {
+      "id": "7e16e28e64e414b0",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T09:34:19Z",
+      "published_label": "23 Dec 2026 · 09:34Z",
+      "age_label": "1h ago",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "source_kind": "rss",
+      "category": "global",
+      "regions": [
+        "global"
+      ],
+      "priority": 20,
+      "cluster_key": "kenya declares itself free of ebola after 42 days with no new cases"
+    },
+    {
+      "id": "7a89592950911e3a",
+      "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+      "summary": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised electronic design automation (EDA) tools, as China seeks to overcome computing constraints a…",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
+      "published_at": "2026-12-23T09:31:02Z",
+      "published_label": "23 Dec 2026 · 09:31Z",
+      "age_label": "1h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "china",
+        "russia"
+      ],
+      "priority": 20,
+      "cluster_key": "minimax teams up with 4 chinese chip software firms to boost aipowered eda tools"
+    },
+    {
+      "id": "ed811138c04fd94f",
+      "title": "Home Affairs Department under fire after ‘human-error blunder’ exposes 1,800 email addresses",
+      "summary": "Hong Kong’s Home Affairs Department is under fire over a “human-error blunder” in which recruitment messages exposed the email addresses of about 1,800 people, prompting the privacy watchdog to launch a compliance probe. The Office of the Privacy Commissioner for Personal Data (…",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379128/home-affairs-department-under-fire-after-human-error-blunder-exposes-1800-email-addresses",
+      "published_at": "2026-12-23T09:30:28Z",
+      "published_label": "23 Dec 2026 · 09:30Z",
+      "age_label": "1h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 20,
+      "cluster_key": "home affairs department under fire after humanerror blunder exposes 1800 email addresses"
+    },
+    {
+      "id": "42d98035eca37a01",
+      "title": "Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff",
+      "summary": "As rapid developments in artificial intelligence fuel growing anxiety over job displacement in China’s already sluggish labour market, a recent court ruling may offer a legal safeguard. In a case filed by an employee surnamed Cai against her former employer – which fired her aft…",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
+      "published_at": "2026-12-23T09:11:56Z",
+      "published_label": "23 Dec 2026 · 09:11Z",
+      "age_label": "1h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "china"
+      ],
+      "priority": 20,
+      "cluster_key": "beijing court rules ai layoff unlawful warns firms not to shift tech risks to staff"
+    },
+    {
+      "id": "96304ad575e8930b",
+      "title": "Shinzo Abe statue triggers row over Taiwanese leaders’ stance on Japan",
+      "summary": "A statue of the late Japanese prime minister Shinzo Abe has triggered a political row in Taiwan, with some critics denouncing it as “blatant flattery” of Japan, the island’s former colonial ruler. The unveiling of the privately funded bronze statue in the southern city of Tainan…",
+      "url": "https://www.scmp.com/news/china/politics/article/3379118/shinzo-abe-statute-triggers-row-over-taiwanese-leaders-stance-japan",
+      "published_at": "2026-12-23T09:06:20Z",
+      "published_label": "23 Dec 2026 · 09:06Z",
+      "age_label": "1h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "taiwan",
+        "japan"
+      ],
+      "priority": 20,
+      "cluster_key": "shinzo abe statue triggers row over taiwanese leaders stance on japan"
+    },
+    {
+      "id": "fd6b33fdb9747e71",
+      "title": "Hawke's Bay Expressway closed following crash",
+      "summary": "Part of the northbounbd lane is closed while debris is cleared up.",
+      "url": "https://www.rnz.co.nz/news/emergency/3325921/hawke-s-bay-expressway-closed-following-crash",
+      "published_at": "2026-12-23T09:05:35Z",
+      "published_label": "23 Dec 2026 · 09:05Z",
+      "age_label": "1h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "pacific"
+      ],
+      "priority": 20,
+      "cluster_key": "hawkes bay expressway closed following crash"
+    },
+    {
+      "id": "665b8cd32291f074",
+      "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
+      "summary": "A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned ai…",
+      "url": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
+      "published_at": "2026-12-23T09:00:31Z",
+      "published_label": "23 Dec 2026 · 09:00Z",
+      "age_label": "1h ago",
+      "source_id": "war-on-the-rocks",
+      "source_name": "War on the Rocks",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 20,
+      "cluster_key": "modular aircrew for modular aircraft getting ahead of air force machine teaming"
+    },
+    {
+      "id": "37ea9f3e4c06a82d",
+      "title": "No Sara Duterte, no clear heir: the battle for the Philippines’ 2028 presidency",
+      "summary": "Sara Duterte-Carpio’s removal from office has thrown the Philippines’ 2028 presidential race wide open, with analysts saying even her younger brother could face a close contest against rivals she had comfortably outpolled. While the former vice-president led her predecessor Leni…",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379100/no-sara-duterte-no-clear-heir-battle-philippines-2028-presidency",
+      "published_at": "2026-12-23T09:00:10Z",
+      "published_label": "23 Dec 2026 · 09:00Z",
+      "age_label": "1h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 20,
+      "cluster_key": "no sara duterte no clear heir the battle for the philippines 2028 presidency"
+    },
+    {
+      "id": "11e3990be3834424",
+      "title": "Hong Kong construction worker dies after crawler crane traps him in Tseung Kwan O",
+      "summary": "A construction worker has died after being trapped by a crawler crane at a site in Hong Kong’s Tseung Kwan O. The fatal accident happened at 1.20pm at a Housing Authority project site on Pak Shing Kok Road, near the Chinese Medicine Hospital. Fay Siu Sin-man, chief executive of…",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379110/hong-kong-construction-worker-dies-after-crawler-crane-traps-him-tseung-kwan-o",
+      "published_at": "2026-12-23T08:47:30Z",
+      "published_label": "23 Dec 2026 · 08:47Z",
+      "age_label": "2h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "china"
+      ],
+      "priority": 20,
+      "cluster_key": "hong kong construction worker dies after crawler crane traps him in tseung kwan o"
+    },
+    {
+      "id": "696e08ff7c557076",
+      "title": "Hong Kong to tighten grip on claw machines with licences for devices and premises",
+      "summary": "Hong Kong is set to introduce a licensing regime covering both claw machines and the premises that operate them, with an amendment bill to be gazetted on Thursday before its first reading in the Legislative Council next month. More than half a year after its consultation paper p…",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379116/hong-kong-tighten-grip-claw-machines-licences-devices-and-premises",
+      "published_at": "2026-12-23T08:46:48Z",
+      "published_label": "23 Dec 2026 · 08:46Z",
+      "age_label": "2h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 20,
+      "cluster_key": "hong kong to tighten grip on claw machines with licences for devices and premises"
+    },
+    {
+      "id": "f95e1d5fb6d6ecf9",
+      "title": "Philippine senator Robin Padilla shaves head in plea for compatriots jailed in Malaysia",
+      "summary": "A Philippine senator has shaved his head and moustache outside the Malaysian embassy in a plea for the release of seven compatriots jailed for 15 years each after their boat allegedly drifted into Malaysian waters. The seven Filipinos, including two police officers, were arreste…",
+      "url": "https://www.scmp.com/week-asia/people/article/3379114/philippine-senator-shaves-head-brotherly-protest-over-7-compatriots-jailed-malaysia",
+      "published_at": "2026-12-23T08:41:24Z",
+      "published_label": "23 Dec 2026 · 08:41Z",
+      "age_label": "2h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia",
+        "europe"
+      ],
+      "priority": 20,
+      "cluster_key": "philippine senator robin padilla shaves head in plea for compatriots jailed in malaysia"
+    },
+    {
+      "id": "45eadcd23f86d09f",
+      "title": "China's MERS cases: Everything we know so far",
+      "summary": "The Ministry of Health said the risk to New Zealand remains low for Middle Eastern Respiratory Syndrome (MERS).",
+      "url": "https://www.rnz.co.nz/news/world/3325621/china-s-mers-cases-everything-we-know-so-far",
+      "published_at": "2026-12-23T08:37:25Z",
+      "published_label": "23 Dec 2026 · 08:37Z",
+      "age_label": "2h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz",
+        "china",
+        "middle-east"
+      ],
+      "priority": 20,
+      "cluster_key": "chinas mers cases everything we know so far"
+    },
+    {
+      "id": "cd8c050fa58674dc",
+      "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
+      "summary": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center…",
+      "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+      "published_at": "2026-12-23T08:30:41Z",
+      "published_label": "23 Dec 2026 · 08:30Z",
+      "age_label": "2h ago",
+      "source_id": "war-on-the-rocks",
+      "source_name": "War on the Rocks",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "middle-east",
+        "europe"
+      ],
+      "priority": 38,
+      "cluster_key": "2026 in 15 conversations our staffs favorite membersonly episodes and newsletters"
+    },
+    {
+      "id": "4b69a9d086afe729",
+      "title": "How tech will shape Hong Kong, and its leadership",
+      "summary": "The biggest set of dangers facing Hong Kong in the short term, and the biggest set of opportunities facing us in the longer term, all revolve around the same thing: technology. This simple fact could have major implications for the composition of the city’s leadership team in th…",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378890/how-tech-will-shape-hong-kong-and-its-leadership",
+      "published_at": "2026-12-23T08:30:08Z",
+      "published_label": "23 Dec 2026 · 08:30Z",
+      "age_label": "2h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 20,
+      "cluster_key": "how tech will shape hong kong and its leadership"
+    },
+    {
+      "id": "6bbc64b16902b4b0",
+      "title": "SCMP Plus’ year in review 2026: China’s economy",
+      "summary": "Subscribers: The Daily Pulse will not be published on December 24 or 25. We resume publication on Monday, December 28. Merry Christmas! China’s whopping global trade surplus, which is set to hit yet another annual record, dominated economy-related news in 2026 as the country fen…",
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3377947/scmp-plus-year-review-2026-chinas-economy",
+      "published_at": "2026-12-23T08:15:45Z",
+      "published_label": "23 Dec 2026 · 08:15Z",
+      "age_label": "2h ago",
+      "source_id": "scmp",
+      "source_name": "South China Morning Post",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "china"
+      ],
+      "priority": 20,
+      "cluster_key": "scmp plus year in review 2026 chinas economy"
+    },
+    {
+      "id": "00e19f845b166dc6",
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T08:04:26Z",
+      "published_label": "23 Dec 2026 · 08:04Z",
+      "age_label": "2h ago",
+      "source_id": "bbc-asia",
+      "source_name": "BBC Asia",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 20,
+      "cluster_key": "uk renews calls for release of jimmy lai following reports of hospitalisation"
+    },
+    {
+      "id": "6154236a0e5bcf2e",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T08:03:46Z",
+      "published_label": "23 Dec 2026 · 08:03Z",
+      "age_label": "2h ago",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "source_kind": "rss",
+      "category": "global",
+      "regions": [
+        "global"
+      ],
+      "priority": 20,
+      "cluster_key": "serbias student movement finally agrees choice for pm two months after ousting vučić"
+    },
+    {
+      "id": "fff797aa6c0243b5",
+      "title": "The First U.S. Army Christmas: Washington and the Hessians",
+      "summary": "Editor’s Note: This article was originally published in 2023.It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Continental Army, having suffered a series of major setbacks in…",
+      "url": "https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/",
+      "published_at": "2026-12-23T08:00:06Z",
+      "published_label": "23 Dec 2026 · 08:00Z",
+      "age_label": "2h ago",
+      "source_id": "war-on-the-rocks",
+      "source_name": "War on the Rocks",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "us"
+      ],
+      "priority": 20,
+      "cluster_key": "the first us army christmas washington and the hessians"
+    },
+    {
+      "id": "9c844d7187ef8e98",
+      "title": "Two more arrests after alleged assault, firearms incident in Christchurch",
+      "summary": "A 38-year-old woman and a 54-year-old man both face charges of wounding with intent to cause grievous bodily harm.",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3325066/two-more-arrests-after-alleged-assault-firearms-incident-in-christchurch",
+      "published_at": "2026-12-23T07:45:45Z",
+      "published_label": "23 Dec 2026 · 07:45Z",
+      "age_label": "3h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 20,
+      "cluster_key": "two more arrests after alleged assault firearms incident in christchurch"
+    },
+    {
+      "id": "a29c987faa83ffbc",
+      "title": "Native wildlife dying as Hawke's Bay stream dries up",
+      "summary": "Hundreds of eels have been found dead along the Paritua Stream, as horrified locals watch the kilometre-long stream evaporate.",
+      "url": "https://www.rnz.co.nz/news/environment/3321867/native-wildlife-dying-as-hawke-s-bay-stream-dries-up",
+      "published_at": "2026-12-23T07:33:44Z",
+      "published_label": "23 Dec 2026 · 07:33Z",
+      "age_label": "3h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "pacific"
+      ],
+      "priority": 20,
+      "cluster_key": "native wildlife dying as hawkes bay stream dries up"
+    },
+    {
+      "id": "ae3f9a337489bede",
+      "title": "Toxic chemical misrepresented as methamphetamine in Auckland",
+      "summary": "High Alert issued a notification that N-methylcyclohexylamine had been brought into a drug-checking clinic.",
+      "url": "https://www.rnz.co.nz/news/health/3324751/toxic-chemical-misrepresented-as-methamphetamine-in-auckland",
+      "published_at": "2026-12-23T07:12:26Z",
+      "published_label": "23 Dec 2026 · 07:12Z",
+      "age_label": "3h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 20,
+      "cluster_key": "toxic chemical misrepresented as methamphetamine in auckland"
+    },
+    {
+      "id": "836b913513f9f017",
+      "title": "Firefighters contain blaze on North Canterbury property",
+      "summary": "Two people have been taken to hospital, one with serious injuries and the other with moderate injuries.",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3322941/firefighters-contain-blaze-on-north-canterbury-property",
+      "published_at": "2026-12-23T07:10:25Z",
+      "published_label": "23 Dec 2026 · 07:10Z",
+      "age_label": "3h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "pacific"
+      ],
+      "priority": 20,
+      "cluster_key": "firefighters contain blaze on north canterbury property"
+    },
+    {
+      "id": "6e570fba97af30d1",
+      "title": "Auckland councillors vote to censure Mayor Wayne Brown",
+      "summary": "Auckland councillors voted to censure Wayne Brown over his conduct at an event, and requested the he undertake coaching, at his own expense.",
+      "url": "https://www.rnz.co.nz/news/regions_auckland/3315086/auckland-councillors-vote-to-censure-mayor-wayne-brown",
+      "published_at": "2026-12-23T06:21:59Z",
+      "published_label": "23 Dec 2026 · 06:21Z",
+      "age_label": "4h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 20,
+      "cluster_key": "auckland councillors vote to censure mayor wayne brown"
+    },
+    {
+      "id": "7cb493411ca2a771",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T06:15:28Z",
+      "published_label": "23 Dec 2026 · 06:15Z",
+      "age_label": "4h ago",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "source_kind": "rss",
+      "category": "global",
+      "regions": [
+        "middle-east"
+      ],
+      "priority": 20,
+      "cluster_key": "no immediate plan for further military action in iran says trump after eisenkot meeting"
+    },
+    {
+      "id": "635624ef927cde19",
+      "title": "Commentator Ian Smith on Black Caps' victory: 'It meant so much'",
+      "summary": "The veteran broadcaster said his emotions got the better of him as New Zealand won in Adelaide and that he’s \"quietly apologetic for my behaviour\".",
+      "url": "https://www.rnz.co.nz/news/sport/3320210/commentator-ian-smith-on-black-caps-victory-it-meant-so-much",
+      "published_at": "2026-12-23T05:32:37Z",
+      "published_label": "23 Dec 2026 · 05:32Z",
+      "age_label": "5h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 20,
+      "cluster_key": "commentator ian smith on black caps victory it meant so much"
+    },
+    {
+      "id": "ac79987594ec62e1",
+      "title": "Delays expected as Auckland's Northern Motorway closes at Grafton",
+      "summary": "Traffic travelling northbound, connecting from SH16 to SH1, is affected.",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3322558/delays-expected-as-auckland-s-northern-motorway-closes-at-grafton",
+      "published_at": "2026-12-23T04:36:00Z",
+      "published_label": "23 Dec 2026 · 04:36Z",
+      "age_label": "6h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 10,
+      "cluster_key": "delays expected as aucklands northern motorway closes at grafton"
+    },
+    {
+      "id": "aac1be68c6110ae2",
+      "title": "Complaint against Nelson Mayor Nick Smith alleged a 'pattern of behaviour'",
+      "summary": "The council has agreed to censure Nick Smith based on an investigation’s findings and limit his interactions with staff.",
+      "url": "https://www.rnz.co.nz/news/political/3322401/complaint-against-nelson-mayor-nick-smith-alleged-a-pattern-of-behaviour",
+      "published_at": "2026-12-23T04:24:06Z",
+      "published_label": "23 Dec 2026 · 04:24Z",
+      "age_label": "6h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "pacific"
+      ],
+      "priority": 10,
+      "cluster_key": "complaint against nelson mayor nick smith alleged a pattern of behaviour"
+    },
+    {
+      "id": "49b13a4652b118d3",
+      "title": "High Court ends receivership of well-known Wellington landlord's companies",
+      "summary": "Eight of Matthew Ryan's companies had been put into interim receivership by the High Court in July after a property dispute, which has since been resolved.",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3322212/high-court-ends-receivership-of-well-known-wellington-landlord-s-companies",
+      "published_at": "2026-12-23T04:15:41Z",
+      "published_label": "23 Dec 2026 · 04:15Z",
+      "age_label": "6h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 10,
+      "cluster_key": "high court ends receivership of wellknown wellington landlords companies"
+    },
+    {
+      "id": "b44f44edf4ae9038",
+      "title": "Nearly 100 Auckland drivers pinged for drink-driving in police operation",
+      "summary": "Police breath tested close to 33,000 motorists over six days in South Auckland.",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3320937/nearly-100-auckland-drivers-pinged-for-drink-driving-in-police-operation",
+      "published_at": "2026-12-23T03:45:56Z",
+      "published_label": "23 Dec 2026 · 03:45Z",
+      "age_label": "7h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "nz"
+      ],
+      "priority": 10,
+      "cluster_key": "nearly 100 auckland drivers pinged for drinkdriving in police operation"
+    },
+    {
+      "id": "4a1fca809eb996be",
+      "title": "AirCalin's new long-haul aircraft arrives in New Caledonia",
+      "summary": "The latest addition to the fleet of New Caledonia's national carrier AirCalin has arrived",
+      "url": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+      "published_at": "2026-12-23T03:27:54Z",
+      "published_label": "23 Dec 2026 · 03:27Z",
+      "age_label": "7h ago",
+      "source_id": "rnz-news",
+      "source_name": "RNZ News",
+      "source_kind": "rss",
+      "category": "nz-pacific",
+      "regions": [
+        "pacific"
+      ],
+      "priority": 10,
+      "cluster_key": "aircalins new longhaul aircraft arrives in new caledonia"
+    },
+    {
+      "id": "f0ba11b9e6b9f1b9",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T03:03:02Z",
+      "published_label": "23 Dec 2026 · 03:03Z",
+      "age_label": "7h ago",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "source_kind": "rss",
+      "category": "global",
+      "regions": [
+        "global"
+      ],
+      "priority": 28,
+      "cluster_key": "dunesday lifts hollywood box office past 10bn for first time since pandemic"
     },
     {
       "id": "17798895426bcabd",
@@ -290,7 +876,7 @@
       "url": "https://www.rnz.co.nz/news/science-and-technology/3314421/ministry-says-us-firm-never-sought-export-approval-for-moa-bones",
       "published_at": "2026-12-23T02:52:02Z",
       "published_label": "23 Dec 2026 · 02:52Z",
-      "age_label": "38m ago",
+      "age_label": "7h ago",
       "source_id": "rnz-news",
       "source_name": "RNZ News",
       "source_kind": "rss",
@@ -298,262 +884,62 @@
       "regions": [
         "pacific"
       ],
-      "priority": 30,
+      "priority": 10,
       "cluster_key": "ministry says us firm never sought export approval for moa bones"
     },
     {
-      "id": "97f504c87ea080e3",
-      "title": "Celebrating Christmas in Hong Kong? Where to catch festive lights, shop and dine",
-      "summary": "A wave of festive cheer is sweeping across Hong Kong as Christmas lights up the city for locals and visitors. The holiday spans a long weekend from Friday to Sunday, with a fresh cold front adding to the festive mood. The South China Morning Post rounds up popular activities to…",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379049/celebrating-christmas-hong-kong-where-catch-festive-lights-shop-and-dine",
-      "published_at": "2026-12-23T02:50:25Z",
-      "published_label": "23 Dec 2026 · 02:50Z",
-      "age_label": "40m ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 30,
-      "cluster_key": "celebrating christmas in hong kong where to catch festive lights shop and dine"
-    },
-    {
-      "id": "3c6e6c0d60b1b438",
-      "title": "Humans were greening deserts in northwest China 3,000 years ago, study finds",
-      "summary": "Nearly 1,000 years before the dawn of the Silk Roads, people in China’s northwestern Tarim Basin were expanding fertile desert oases well beyond what natural conditions allowed at the time. Tarim is home to the Taklamakan, China’s largest desert. Beginning around three millennia…",
-      "url": "https://www.scmp.com/news/china/science/article/3379052/humans-were-greening-deserts-northwest-china-3000-years-ago-study-finds",
-      "published_at": "2026-12-23T02:45:07Z",
-      "published_label": "23 Dec 2026 · 02:45Z",
-      "age_label": "45m ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 30,
-      "cluster_key": "humans were greening deserts in northwest china 3000 years ago study finds"
-    },
-    {
-      "id": "cb9615ae3427f74b",
+      "id": "d458bf8306bfd44e",
       "title": "Man charged with manslaughter after Northland crash",
       "summary": "Police say the crash happened as two cars were travelling at speed on State Highway 1.",
       "url": "https://www.rnz.co.nz/news/crime-and-justice/3320699/man-charged-with-manslaughter-after-northland-crash",
       "published_at": "2026-12-23T02:43:36Z",
       "published_label": "23 Dec 2026 · 02:43Z",
-      "age_label": "46m ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
+      "age_label": "8h ago",
+      "source_id": "rnz-national",
+      "source_name": "RNZ National",
       "source_kind": "rss",
       "category": "nz-pacific",
       "regions": [
         "pacific"
       ],
-      "priority": 30,
+      "priority": 10,
       "cluster_key": "man charged with manslaughter after northland crash"
     },
     {
-      "id": "81a1a76fd1ca568f",
-      "title": "Australia’s Coles gets US$234 million sales boost amid Woolworths’ hack chaos",
-      "summary": "Australia’s second-biggest supermarket Coles said on Wednesday sales had surged since rival Woolworths was crippled by one of the country’s worst-ever cyberattacks, forcing the retailer to suspend online shopping. Coles told investors it had revised its sales guidance “due to th…",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3379060/australias-coles-gets-us234-million-sales-boost-amid-woolworths-hack-chaos",
-      "published_at": "2026-12-23T02:39:26Z",
-      "published_label": "23 Dec 2026 · 02:39Z",
-      "age_label": "51m ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "australia"
-      ],
-      "priority": 30,
-      "cluster_key": "australias coles gets us234 million sales boost amid woolworths hack chaos"
-    },
-    {
-      "id": "96045a60a514d40e",
-      "title": "'Contempt': Pegasus Golf Course housing battle reignites days before Christmas",
-      "summary": "Waimakariri mayor Dan Gordon says Wolfbrook intends to make another bid through the fast-track process.",
-      "url": "https://www.rnz.co.nz/news/regions_canterbury/3319789/contempt-pegasus-golf-course-housing-battle-reignites-days-before-christmas",
-      "published_at": "2026-12-23T02:38:44Z",
-      "published_label": "23 Dec 2026 · 02:38Z",
-      "age_label": "51m ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 30,
-      "cluster_key": "contempt pegasus golf course housing battle reignites days before christmas"
-    },
-    {
-      "id": "337a7c03c9608881",
-      "title": "China exam proctors slammed for cutting candidates’ eyelashes before arts entrance exam",
-      "summary": "An arts entrance exam authority in eastern China has sparked public backlash after requiring candidates to have their eyelashes trimmed because officials thought they were too long or curled. Students who refused, the news outlet Chao News reported, risked being disqualified fro…",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379058/china-exam-proctors-slammed-cutting-candidates-eyelashes-arts-entrance-exam",
-      "published_at": "2026-12-23T02:38:28Z",
-      "published_label": "23 Dec 2026 · 02:38Z",
-      "age_label": "51m ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 30,
-      "cluster_key": "china exam proctors slammed for cutting candidates eyelashes before arts entrance exam"
-    },
-    {
-      "id": "5af0c126d478056d",
-      "title": "Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy",
-      "summary": "Clint Eastwood, who defined movie-screen machismo by portraying steely characters such as Dirty Harry and “the Man with No Name” before becoming an Oscar-winning director, has died at the age of 96. Susie Arons, ⁠a spokesperson for the Eastwood family, confirmed that the actor d…",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96",
-      "published_at": "2026-12-23T02:11:31Z",
-      "published_label": "23 Dec 2026 · 02:11Z",
-      "age_label": "1h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "se-asia"
-      ],
-      "priority": 20,
-      "cluster_key": "hollywood titan clint eastwood dead at 96 leaving a towering film legacy"
-    },
-    {
-      "id": "7455bb485f7a9995",
+      "id": "f081bc16e079b976",
       "title": "Guam kingfishers edge closer to homecoming after nearly 40 years",
       "summary": "Conservationists are a step closer to returning the Guam kingfisher to its native island nearly four decades after it disappeared from the wild.",
       "url": "https://www.rnz.co.nz/news/pacific/3320040/guam-kingfishers-edge-closer-to-homecoming-after-nearly-40-years",
       "published_at": "2026-12-23T02:02:43Z",
       "published_label": "23 Dec 2026 · 02:02Z",
-      "age_label": "1h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
+      "age_label": "8h ago",
+      "source_id": "rnz-pacific",
+      "source_name": "RNZ Pacific",
       "source_kind": "rss",
       "category": "nz-pacific",
       "regions": [
         "pacific"
       ],
-      "priority": 20,
+      "priority": 10,
       "cluster_key": "guam kingfishers edge closer to homecoming after nearly 40 years"
     },
     {
-      "id": "9930c86835fac894",
-      "title": "UK calls for release of Jimmy Lai following reports of hospitalisation",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T02:01:15Z",
-      "published_label": "23 Dec 2026 · 02:01Z",
-      "age_label": "1h ago",
-      "source_id": "bbc-asia",
-      "source_name": "BBC Asia",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "se-asia"
-      ],
-      "priority": 20,
-      "cluster_key": "uk calls for release of jimmy lai following reports of hospitalisation"
-    },
-    {
-      "id": "368b6ad9b40f3a54",
-      "title": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
-      "summary": "China’s largest hotpot chain Haidilao International Holding is giving its employees commemorative gold coins and ingots as tenure-based bonuses, spending nearly 100 million yuan (US$15 million) this year. The perk, formally named the “long-term service award” this year, includes…",
-      "url": "https://www.scmp.com/business/china-business/article/3379006/chinese-hotpot-chain-haidilao-gives-us15-million-gold-rewards-long-term-employees",
-      "published_at": "2026-12-23T02:00:08Z",
-      "published_label": "23 Dec 2026 · 02:00Z",
-      "age_label": "1h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 20,
-      "cluster_key": "chinese hotpot chain haidilao gives us15 million in gold rewards to longterm employees"
-    },
-    {
-      "id": "76f61326a1650a47",
+      "id": "5793fa0a062a67c4",
       "title": "South Auckland neighbours come together to prepare for emergencies",
       "summary": "An initiative called One Love helped South Auckland neighbours look out for each other and tackle local issues.",
       "url": "https://www.rnz.co.nz/news/pacific/3319936/south-auckland-neighbours-come-together-to-prepare-for-emergencies",
       "published_at": "2026-12-23T01:55:59Z",
       "published_label": "23 Dec 2026 · 01:55Z",
-      "age_label": "1h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
+      "age_label": "8h ago",
+      "source_id": "rnz-pacific",
+      "source_name": "RNZ Pacific",
       "source_kind": "rss",
       "category": "nz-pacific",
       "regions": [
         "nz"
       ],
-      "priority": 20,
+      "priority": 10,
       "cluster_key": "south auckland neighbours come together to prepare for emergencies"
-    },
-    {
-      "id": "2c81a9baac4e2c75",
-      "title": "Clint Eastwood has died, aged 96",
-      "summary": "The American actor and director was 96.",
-      "url": "https://www.rnz.co.nz/life/people/celebrity/clint-eastwood-has-died-aged-96",
-      "published_at": "2026-12-23T01:52:57Z",
-      "published_label": "23 Dec 2026 · 01:52Z",
-      "age_label": "1h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "us",
-        "pacific"
-      ],
-      "priority": 20,
-      "cluster_key": "clint eastwood has died aged 96"
-    },
-    {
-      "id": "e0f2cde251bf9b4c",
-      "title": "Will 2027 bring US-China mutually assured construction?",
-      "summary": "When Richard Nixon visited China in 1972, neither Chinese leader Mao Zedong nor the US president entertained any illusions about the prospects of converting the other to his political convictions. The Shanghai Communique instead explicitly acknowledged the “essential differences…",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378768/will-2027-bring-us-china-mutually-assured-construction",
-      "published_at": "2026-12-23T01:30:06Z",
-      "published_label": "23 Dec 2026 · 01:30Z",
-      "age_label": "2h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 20,
-      "cluster_key": "will 2027 bring uschina mutually assured construction"
-    },
-    {
-      "id": "b8f401aed6265fba",
-      "title": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
-      "summary": "US President Donald Trump on Tuesday played down the chances of a new American-Israeli offensive against Iran after holding his first meeting with new Israeli prime minister Gadi Eisenkot. The two leaders stressed their warm relations after the talks, which saw Eisenkot seeking…",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
-      "published_at": "2026-12-23T01:23:00Z",
-      "published_label": "23 Dec 2026 · 01:23Z",
-      "age_label": "2h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "middle-east",
-        "us"
-      ],
-      "priority": 20,
-      "cluster_key": "no immediate plan for new iran action trump says after talks with eisenkot"
     },
     {
       "id": "7062e5b811115ff1",
@@ -562,7 +948,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T01:18:57Z",
       "published_label": "23 Dec 2026 · 01:18Z",
-      "age_label": "2h ago",
+      "age_label": "9h ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -570,7 +956,7 @@
       "regions": [
         "india"
       ],
-      "priority": 20,
+      "priority": 10,
       "cluster_key": "indiabangladesh tensions simmer as hasina signals bid to return"
     },
     {
@@ -580,7 +966,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T01:08:35Z",
       "published_label": "23 Dec 2026 · 01:08Z",
-      "age_label": "2h ago",
+      "age_label": "9h ago",
       "source_id": "bbc-world",
       "source_name": "BBC World",
       "source_kind": "rss",
@@ -588,189 +974,44 @@
       "regions": [
         "us"
       ],
-      "priority": 20,
+      "priority": 10,
       "cluster_key": "trump confirms deal to sell historic property near white house to his library foundation"
     },
     {
-      "id": "e8aa991127a89fe4",
-      "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
-      "summary": "A helmeted, armour-clad humanoid robot built for frontline military support offered a striking glimpse of futuristic warfare at China’s largest air show, yet it remains years away from being battlefield-ready, state media said. Developed by the country’s leading defence contract…",
-      "url": "https://www.scmp.com/news/china/military/article/3379009/china-shows-helmeted-humanoid-robot-soldier-real-combat-years-away",
-      "published_at": "2026-12-23T01:00:06Z",
-      "published_label": "23 Dec 2026 · 01:00Z",
-      "age_label": "2h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
+      "id": "aceb48e2c46dee9c",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:36:26Z",
+      "published_label": "23 Dec 2026 · 00:36Z",
+      "age_label": "10h ago",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
       "source_kind": "rss",
-      "category": "apac-security",
+      "category": "global",
       "regions": [
-        "china"
+        "global"
       ],
-      "priority": 20,
-      "cluster_key": "china shows off helmeted humanoid robot soldier but real combat is years away"
+      "priority": 10,
+      "cluster_key": "an uncontacted tribe has emerged from the amazon in brazil what should happen now"
     },
     {
-      "id": "9ab9b2c176ff65b5",
-      "title": "Japan’s ‘reckless’ military build-up draws attack warning from North Korea",
-      "summary": "North Korea slammed Tokyo’s new security strategy as a “reckless” military build-up and warned that it could make Japan a target, the country’s state news agency reported on Wednesday. “As regards Japan’s reckless military moves, the DPRK has already warned that it cannot but in…",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea",
-      "published_at": "2026-12-23T00:40:50Z",
-      "published_label": "23 Dec 2026 · 00:40Z",
-      "age_label": "2h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
+      "id": "a9ae87dd8760265b",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:23:56Z",
+      "published_label": "23 Dec 2026 · 00:23Z",
+      "age_label": "10h ago",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
       "source_kind": "rss",
-      "category": "apac-security",
+      "category": "global",
       "regions": [
-        "japan",
-        "korea"
+        "global"
       ],
-      "priority": 20,
-      "cluster_key": "japans reckless military buildup draws attack warning from north korea"
-    },
-    {
-      "id": "9596870f907cbebb",
-      "title": "Pike River manslaughter accused to keep name secret, for now",
-      "summary": "The man's lawyer said the arrest and charges had taken a \"significant toll on his mental health and family\".",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3319528/pike-river-manslaughter-accused-to-keep-name-secret-for-now",
-      "published_at": "2026-12-23T00:33:21Z",
-      "published_label": "23 Dec 2026 · 00:33Z",
-      "age_label": "2h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 20,
-      "cluster_key": "pike river manslaughter accused to keep name secret for now"
-    },
-    {
-      "id": "d1b225b6024af9f0",
-      "title": "Selfies and festive tours top mainland Chinese visitors’ Hong Kong Christmas wish lists",
-      "summary": "Selfies at Christmas installations and tours of the city’s festive displays have become the most popular activities for mainland Chinese visitors to Hong Kong this holiday season, as the city braces for a surge in cross-border arrivals. On Rednote, the mainland social media plat…",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379030/selfies-and-festive-tours-top-chinese-visitors-hong-kong-christmas-wish-lists",
-      "published_at": "2026-12-23T00:30:08Z",
-      "published_label": "23 Dec 2026 · 00:30Z",
-      "age_label": "3h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 20,
-      "cluster_key": "selfies and festive tours top mainland chinese visitors hong kong christmas wish lists"
-    },
-    {
-      "id": "2030558682bfd891",
-      "title": "Treasure hunters flock to Chinese riverbed after historic coins are dug out of the mud",
-      "summary": "A river dredging project in southwest China turned into a treasure hunt after it uncovered a trove of ancient coins. The works around the Erjiangsi Arch Bridge in Chengdu, designed to reduce the risk of flooding on the Jin River, drained large areas of the riverbed. Videos circu…",
-      "url": "https://www.scmp.com/news/china/article/3379024/treasure-hunters-flock-chinese-riverbed-after-historic-coins-are-dug-out-mud",
-      "published_at": "2026-12-23T00:00:16Z",
-      "published_label": "23 Dec 2026 · 00:00Z",
-      "age_label": "3h ago",
-      "source_id": "scmp",
-      "source_name": "South China Morning Post",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 20,
-      "cluster_key": "treasure hunters flock to chinese riverbed after historic coins are dug out of the mud"
-    },
-    {
-      "id": "5a1ac52637ed042f",
-      "title": "'Be aware': Guidelines released on alcoholic content of Asian beverages",
-      "summary": "A health provider says individuals who consume alcoholic drinks from Asia typically don't know how many standard drinks the beverages contain.",
-      "url": "https://www.rnz.co.nz/news/chinese_english/3318465/be-aware-guidelines-released-on-alcoholic-content-of-asian-beverages",
-      "published_at": "2026-12-22T23:35:24Z",
-      "published_label": "22 Dec 2026 · 23:35Z",
-      "age_label": "3h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 20,
-      "cluster_key": "be aware guidelines released on alcoholic content of asian beverages"
-    },
-    {
-      "id": "856291087e0ccd5d",
-      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-      "summary": "Here’s a list of all the companies affected so far, and what to do if your data may have been breached.",
-      "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "published_at": "2026-12-22T23:27:07Z",
-      "published_label": "22 Dec 2026 · 23:27Z",
-      "age_label": "4h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "nz"
-      ],
-      "priority": 20,
-      "cluster_key": "new zealand cybersecurity breaches tracking the hacks"
-    },
-    {
-      "id": "74189deac9edf3bd",
-      "title": "Rural insurer FMG hit by cyber attack",
-      "summary": "FMG has temporarily deactivated its online platform as a precaution after some client information was affected in a cyber attack.",
-      "url": "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack",
-      "published_at": "2026-12-22T23:23:51Z",
-      "published_label": "22 Dec 2026 · 23:23Z",
-      "age_label": "4h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 38,
-      "cluster_key": "rural insurer fmg hit by cyber attack"
-    },
-    {
-      "id": "44f360bf8b0d4e49",
-      "title": "Farmers ask for Government 'Plan B' on toxic weed",
-      "summary": "A plan to tackle toxic Madagascar ragwort fell over after industry groups withdrew funding, while the weed has now reached South Wairarapa.",
-      "url": "https://www.rnz.co.nz/news/country/3318761/farmers-ask-for-government-plan-b-on-toxic-weed",
-      "published_at": "2026-12-22T23:09:01Z",
-      "published_label": "22 Dec 2026 · 23:09Z",
-      "age_label": "4h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 20,
-      "cluster_key": "farmers ask for government plan b on toxic weed"
-    },
-    {
-      "id": "fa56d877b51f46a0",
-      "title": "Technical issue affecting scheduled payments for Westpac customers fixed",
-      "summary": "The bank earlieer warned customers that their scheduled payments may not go out as planned.",
-      "url": "https://www.rnz.co.nz/news/business/3318472/technical-issue-affecting-scheduled-payments-for-westpac-customers-fixed",
-      "published_at": "2026-12-22T23:04:36Z",
-      "published_label": "22 Dec 2026 · 23:04Z",
-      "age_label": "4h ago",
-      "source_id": "rnz-news",
-      "source_name": "RNZ News",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 20,
-      "cluster_key": "technical issue affecting scheduled payments for westpac customers fixed"
+      "priority": 10,
+      "cluster_key": "somalias national airline is back but for how long can it stay airborne"
     },
     {
       "id": "c7aee81f261ee677",
@@ -779,7 +1020,7 @@
       "url": "https://www.rnz.co.nz/news/pacific/3318503/cyclone-zita-being-monitored-near-french-polynesia",
       "published_at": "2026-12-22T22:52:47Z",
       "published_label": "22 Dec 2026 · 22:52Z",
-      "age_label": "4h ago",
+      "age_label": "11h ago",
       "source_id": "rnz-pacific",
       "source_name": "RNZ Pacific",
       "source_kind": "rss",
@@ -787,7 +1028,7 @@
       "regions": [
         "pacific"
       ],
-      "priority": 20,
+      "priority": 10,
       "cluster_key": "cyclone zita being monitored near french polynesia"
     },
     {
@@ -797,7 +1038,7 @@
       "url": "https://www.rnz.co.nz/news/pacific/3315837/vanuatu-gets-us20-million-for-loss-and-damage-nz-6-million-for-drought",
       "published_at": "2026-12-22T22:52:47Z",
       "published_label": "22 Dec 2026 · 22:52Z",
-      "age_label": "4h ago",
+      "age_label": "11h ago",
       "source_id": "rnz-pacific",
       "source_name": "RNZ Pacific",
       "source_kind": "rss",
@@ -805,7 +1046,7 @@
       "regions": [
         "pacific"
       ],
-      "priority": 20,
+      "priority": 10,
       "cluster_key": "vanuatu gets us20 million for loss and damage nz6 million for drought"
     },
     {
@@ -815,7 +1056,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T22:17:03Z",
       "published_label": "22 Dec 2026 · 22:17Z",
-      "age_label": "5h ago",
+      "age_label": "12h ago",
       "source_id": "bbc-world",
       "source_name": "BBC World",
       "source_kind": "rss",
@@ -823,27 +1064,26 @@
       "regions": [
         "middle-east"
       ],
-      "priority": 20,
+      "priority": 10,
       "cluster_key": "new israeli pm eisenkot meets trump for first time with iran high on agenda"
     },
     {
-      "id": "29a8035c2c58b2f4",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T21:32:03Z",
-      "published_label": "22 Dec 2026 · 21:32Z",
-      "age_label": "5h ago",
-      "source_id": "bbc-world",
-      "source_name": "BBC World",
+      "id": "70cbd8461148b13e",
+      "title": "White House tells agencies to enforce existing laws on AI",
+      "summary": "A Trump administration memo highlights four broad AI risks, including cyberattacks and threats to national security.",
+      "url": "https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/",
+      "published_at": "2026-12-22T20:29:00Z",
+      "published_label": "22 Dec 2026 · 20:29Z",
+      "age_label": "14h ago",
+      "source_id": "defense-one",
+      "source_name": "Defense One",
       "source_kind": "rss",
       "category": "global",
       "regions": [
-        "europe",
-        "russia"
+        "us"
       ],
-      "priority": 38,
-      "cluster_key": "russia and ukraine step up attacks on bridges ahead of first christmas ceasefire"
+      "priority": 10,
+      "cluster_key": "white house tells agencies to enforce existing laws on ai"
     },
     {
       "id": "11d9b2d90612ebe3",
@@ -852,7 +1092,7 @@
       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T20:13:34Z",
       "published_label": "22 Dec 2026 · 20:13Z",
-      "age_label": "7h ago",
+      "age_label": "14h ago",
       "source_id": "bbc-world",
       "source_name": "BBC World",
       "source_kind": "rss",
@@ -870,7 +1110,7 @@
       "url": "https://www.rnz.co.nz/news/pacific/3315838/mariner-o-sullivan-sign-with-png-chiefs",
       "published_at": "2026-12-22T20:05:32Z",
       "published_label": "22 Dec 2026 · 20:05Z",
-      "age_label": "7h ago",
+      "age_label": "14h ago",
       "source_id": "rnz-pacific",
       "source_name": "RNZ Pacific",
       "source_kind": "rss",
@@ -888,7 +1128,7 @@
       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T20:04:03Z",
       "published_label": "22 Dec 2026 · 20:04Z",
-      "age_label": "7h ago",
+      "age_label": "14h ago",
       "source_id": "bbc-world",
       "source_name": "BBC World",
       "source_kind": "rss",
@@ -907,7 +1147,7 @@
       "url": "https://www.rnz.co.nz/news/pacific/3315800/we-need-to-build-stronger-before-the-storm-niue-talks-resilience-with-japan",
       "published_at": "2026-12-22T20:00:37Z",
       "published_label": "22 Dec 2026 · 20:00Z",
-      "age_label": "7h ago",
+      "age_label": "14h ago",
       "source_id": "rnz-pacific",
       "source_name": "RNZ Pacific",
       "source_kind": "rss",
@@ -926,7 +1166,7 @@
       "url": "https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/",
       "published_at": "2026-12-22T19:08:45Z",
       "published_label": "22 Dec 2026 · 19:08Z",
-      "age_label": "8h ago",
+      "age_label": "15h ago",
       "source_id": "war-on-the-rocks",
       "source_name": "War on the Rocks",
       "source_kind": "rss",
@@ -944,7 +1184,7 @@
       "url": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
       "published_at": "2026-12-22T18:59:01Z",
       "published_label": "22 Dec 2026 · 18:59Z",
-      "age_label": "8h ago",
+      "age_label": "15h ago",
       "source_id": "defense-one",
       "source_name": "Defense One",
       "source_kind": "rss",
@@ -962,7 +1202,7 @@
       "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
       "published_at": "2026-12-22T18:51:00Z",
       "published_label": "22 Dec 2026 · 18:51Z",
-      "age_label": "8h ago",
+      "age_label": "15h ago",
       "source_id": "the-record",
       "source_name": "The Record",
       "source_kind": "rss",
@@ -980,7 +1220,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T18:28:47Z",
       "published_label": "22 Dec 2026 · 18:28Z",
-      "age_label": "9h ago",
+      "age_label": "16h ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -998,7 +1238,7 @@
       "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
       "published_at": "2026-12-22T18:14:00Z",
       "published_label": "22 Dec 2026 · 18:14Z",
-      "age_label": "9h ago",
+      "age_label": "16h ago",
       "source_id": "the-record",
       "source_name": "The Record",
       "source_kind": "rss",
@@ -1010,40 +1250,23 @@
       "cluster_key": "ftc sues roblox alleging it failed to protect children from predators"
     },
     {
-      "id": "43004b7d691e9074",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T18:05:19Z",
-      "published_label": "22 Dec 2026 · 18:05Z",
-      "age_label": "9h ago",
-      "source_id": "bbc-world",
-      "source_name": "BBC World",
+      "id": "e584f8f0f56e3ce3",
+      "title": "Taiwanese Frigate Displays New Domestic Vertical Launching System",
+      "summary": "Taipei has equipped its first frigate with a domestically-designed vertical launching system in the Taiwanese Navy’s most significant air defense development in decades. The Republic of China’s Navy’s Kang Ding-class frigate ROCS Chen De (PFG-1208) received eight Hua Yang VLS fo…",
+      "url": "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system",
+      "published_at": "2026-12-22T18:08:36Z",
+      "published_label": "22 Dec 2026 · 18:08Z",
+      "age_label": "16h ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
       "source_kind": "rss",
-      "category": "global",
+      "category": "apac-security",
       "regions": [
-        "africa"
+        "china",
+        "taiwan"
       ],
       "priority": 10,
-      "cluster_key": "johannesburg mayor cuts services to nigerian diplomatic mission over unpaid bill"
-    },
-    {
-      "id": "dc4ab9dcb21bfa94",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T17:58:06Z",
-      "published_label": "22 Dec 2026 · 17:58Z",
-      "age_label": "9h ago",
-      "source_id": "bbc-world",
-      "source_name": "BBC World",
-      "source_kind": "rss",
-      "category": "global",
-      "regions": [
-        "global"
-      ],
-      "priority": 10,
-      "cluster_key": "six members of maradonas medical team guilty of contributing to his death"
+      "cluster_key": "taiwanese frigate displays new domestic vertical launching system"
     },
     {
       "id": "69a42bb01bf6d52e",
@@ -1052,7 +1275,7 @@
       "url": "https://therecord.media/uk-labor-party-data-breach",
       "published_at": "2026-12-22T17:39:00Z",
       "published_label": "22 Dec 2026 · 17:39Z",
-      "age_label": "9h ago",
+      "age_label": "17h ago",
       "source_id": "the-record",
       "source_name": "The Record",
       "source_kind": "rss",
@@ -1070,7 +1293,7 @@
       "url": "https://thediplomat.com/2026/12/fear-and-loathing-in-new-bangladesh/",
       "published_at": "2026-12-22T17:33:00Z",
       "published_label": "22 Dec 2026 · 17:33Z",
-      "age_label": "9h ago",
+      "age_label": "17h ago",
       "source_id": "diplomat",
       "source_name": "The Diplomat",
       "source_kind": "rss",
@@ -1082,22 +1305,22 @@
       "cluster_key": "fear and loathing in new bangladesh"
     },
     {
-      "id": "644127e704659c48",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T17:11:51Z",
-      "published_label": "22 Dec 2026 · 17:11Z",
-      "age_label": "10h ago",
-      "source_id": "bbc-world",
-      "source_name": "BBC World",
+      "id": "2b65562e11f5a6af",
+      "title": "Seven Killed in Three U.S. Strikes on Alleged Drug Boats",
+      "summary": "U.S. forces with U.S. Southern Command’s Joint Task Force Western Hemisphere struck three alleged drug boats last week, killing a total of seven people. SOUTHCOM announced strikes on Thursday, Friday and Saturday on social media site X. Thursday’s strike in the Caribbean killed…",
+      "url": "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats",
+      "published_at": "2026-12-22T17:20:08Z",
+      "published_label": "22 Dec 2026 · 17:20Z",
+      "age_label": "17h ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
       "source_kind": "rss",
-      "category": "global",
+      "category": "apac-security",
       "regions": [
-        "middle-east"
+        "us"
       ],
-      "priority": 28,
-      "cluster_key": "houthis and yemen government trade blame after strike kills 17"
+      "priority": 10,
+      "cluster_key": "seven killed in three us strikes on alleged drug boats"
     },
     {
       "id": "079d5b8f538c5111",
@@ -1106,7 +1329,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T16:41:08Z",
       "published_label": "22 Dec 2026 · 16:41Z",
-      "age_label": "10h ago",
+      "age_label": "18h ago",
       "source_id": "bbc-world",
       "source_name": "BBC World",
       "source_kind": "rss",
@@ -1124,7 +1347,7 @@
       "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
       "published_at": "2026-12-22T16:20:00Z",
       "published_label": "22 Dec 2026 · 16:20Z",
-      "age_label": "11h ago",
+      "age_label": "18h ago",
       "source_id": "the-record",
       "source_name": "The Record",
       "source_kind": "rss",
@@ -1142,7 +1365,7 @@
       "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
       "published_at": "2026-12-22T15:30:00Z",
       "published_label": "22 Dec 2026 · 15:30Z",
-      "age_label": "12h ago",
+      "age_label": "19h ago",
       "source_id": "the-record",
       "source_name": "The Record",
       "source_kind": "rss",
@@ -1154,23 +1377,22 @@
       "cluster_key": "usps says it contained cyberattack after finding suspicious activity on servers"
     },
     {
-      "id": "8c0efb2cd03ccddb",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T14:38:28Z",
-      "published_label": "22 Dec 2026 · 14:38Z",
-      "age_label": "12h ago",
-      "source_id": "bbc-world",
-      "source_name": "BBC World",
+      "id": "de934b3fe66bd168",
+      "title": "GAO Report on Navy Submarine Construction",
+      "summary": "The following is the Dec. 20, 2026, Government Accountability Office Report, Navy Submarine Construction Programs: Persistent Challenges Hinder Progress. From the report The Big Picture The Navy expects to spend more than $276 billion to acquire Columbia class ballistic missile…",
+      "url": "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction",
+      "published_at": "2026-12-22T14:31:24Z",
+      "published_label": "22 Dec 2026 · 14:31Z",
+      "age_label": "20h ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
       "source_kind": "rss",
-      "category": "global",
+      "category": "apac-security",
       "regions": [
-        "china",
-        "europe"
+        "se-asia"
       ],
-      "priority": 10,
-      "cluster_key": "china and eu criticise us move to restrict ai chip exports"
+      "priority": 28,
+      "cluster_key": "gao report on navy submarine construction"
     },
     {
       "id": "b84df1a1324afe5c",
@@ -1179,7 +1401,7 @@
       "url": "https://thediplomat.com/2026/12/what-japans-updated-national-security-strategy-means-for-southeast-asia/",
       "published_at": "2026-12-22T13:30:00Z",
       "published_label": "22 Dec 2026 · 13:30Z",
-      "age_label": "14h ago",
+      "age_label": "21h ago",
       "source_id": "diplomat",
       "source_name": "The Diplomat",
       "source_kind": "rss",
@@ -1197,7 +1419,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T12:57:35Z",
       "published_label": "22 Dec 2026 · 12:57Z",
-      "age_label": "14h ago",
+      "age_label": "21h ago",
       "source_id": "bbc-world",
       "source_name": "BBC World",
       "source_kind": "rss",
@@ -1209,31 +1431,13 @@
       "cluster_key": "serbia blast death toll rises to 20 as russia continues to deny involvement"
     },
     {
-      "id": "7b55056a37afc971",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:47:13Z",
-      "published_label": "22 Dec 2026 · 12:47Z",
-      "age_label": "14h ago",
-      "source_id": "bbc-world",
-      "source_name": "BBC World",
-      "source_kind": "rss",
-      "category": "global",
-      "regions": [
-        "middle-east"
-      ],
-      "priority": 10,
-      "cluster_key": "iran blames us for deadly drone strike in iraq"
-    },
-    {
       "id": "1e2d358323894b66",
       "title": "Australia, Timor-Leste Set Out Plan for Deeper Relations",
       "summary": "The agenda-setting agreement sets out practical pathways forward from the New Partnership for a New Era signed back in January.",
       "url": "https://thediplomat.com/2026/12/australia-timor-leste-set-out-plan-for-deeper-relations/",
       "published_at": "2026-12-22T12:28:00Z",
       "published_label": "22 Dec 2026 · 12:28Z",
-      "age_label": "15h ago",
+      "age_label": "22h ago",
       "source_id": "diplomat",
       "source_name": "The Diplomat",
       "source_kind": "rss",
@@ -1251,7 +1455,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T12:25:25Z",
       "published_label": "22 Dec 2026 · 12:25Z",
-      "age_label": "15h ago",
+      "age_label": "22h ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -1269,7 +1473,7 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "published_at": "2026-12-22T12:00:00Z",
       "published_label": "22 Dec 2026 · 12:00Z",
-      "age_label": "15h ago",
+      "age_label": "22h ago",
       "source_id": "cisa",
       "source_name": "CISA Advisories",
       "source_kind": "rss",
@@ -1281,31 +1485,13 @@
       "cluster_key": "cisa adds two known exploited vulnerabilities to catalog"
     },
     {
-      "id": "a8ba7546b58efd3e",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T11:56:42Z",
-      "published_label": "22 Dec 2026 · 11:56Z",
-      "age_label": "15h ago",
-      "source_id": "bbc-world",
-      "source_name": "BBC World",
-      "source_kind": "rss",
-      "category": "global",
-      "regions": [
-        "global"
-      ],
-      "priority": 10,
-      "cluster_key": "us federal trade commission sues roblox and its ceo for empty promises over child safety claims"
-    },
-    {
       "id": "bbdbdc07a9691f12",
       "title": "Singapore jails man who punched passenger for reclining seat on flight",
       "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
       "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T09:11:43Z",
       "published_label": "22 Dec 2026 · 09:11Z",
-      "age_label": "18h ago",
+      "age_label": "1d ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -1313,7 +1499,7 @@
       "regions": [
         "se-asia"
       ],
-      "priority": 10,
+      "priority": 0,
       "cluster_key": "singapore jails man who punched passenger for reclining seat on flight"
     },
     {
@@ -1323,7 +1509,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T07:46:08Z",
       "published_label": "22 Dec 2026 · 07:46Z",
-      "age_label": "19h ago",
+      "age_label": "1d ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -1331,7 +1517,7 @@
       "regions": [
         "india"
       ],
-      "priority": 10,
+      "priority": 0,
       "cluster_key": "india bans foreigners from joining antigovernment protests"
     },
     {
@@ -1341,7 +1527,7 @@
       "url": "https://thediplomat.com/2026/12/is-pakistan-rethinking-its-financial-dependence-on-china/",
       "published_at": "2026-12-22T07:41:00Z",
       "published_label": "22 Dec 2026 · 07:41Z",
-      "age_label": "19h ago",
+      "age_label": "1d ago",
       "source_id": "diplomat",
       "source_name": "The Diplomat",
       "source_kind": "rss",
@@ -1349,7 +1535,7 @@
       "regions": [
         "china"
       ],
-      "priority": 10,
+      "priority": 0,
       "cluster_key": "is pakistan rethinking its financial dependence on china"
     },
     {
@@ -1359,7 +1545,7 @@
       "url": "https://thediplomat.com/2026/12/assessing-us-maldives-ties-in-2026/",
       "published_at": "2026-12-22T07:25:00Z",
       "published_label": "22 Dec 2026 · 07:25Z",
-      "age_label": "20h ago",
+      "age_label": "1d ago",
       "source_id": "diplomat",
       "source_name": "The Diplomat",
       "source_kind": "rss",
@@ -1368,7 +1554,7 @@
         "china",
         "us"
       ],
-      "priority": 10,
+      "priority": 0,
       "cluster_key": "assessing usmaldives ties in 2026"
     },
     {
@@ -1407,6 +1593,24 @@
       ],
       "priority": 0,
       "cluster_key": "tongan man charged with murder of nz woman who went missing"
+    },
+    {
+      "id": "dd7b2c0702784a9b",
+      "title": "Skillman Sworn in as Vice Chief of Naval Operations",
+      "summary": "Adm. Brad Skillman was sworn in as the Navy’s second-highest-ranking officer in a ceremony on Sunday. Skillman was confirmed by the Senate in an early Sunday morning vote and was sworn in by Chief of Naval Operations Adm. Daryl Caudle later that day, according to a video posted…",
+      "url": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
+      "published_at": "2026-12-21T23:08:16Z",
+      "published_label": "21 Dec 2026 · 23:08Z",
+      "age_label": "1d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 0,
+      "cluster_key": "skillman sworn in as vice chief of naval operations"
     },
     {
       "id": "85ad261e6deaccfd",
@@ -1535,6 +1739,24 @@
       "cluster_key": "at years end how much ukrainian endurance is left"
     },
     {
+      "id": "3da7c7b92f121add",
+      "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
+      "summary": "The People’s Liberation Army Navy (PLAN) Liaoning Carrier Strike Group (CSG) returned to its homeport of Qingdao, China on Monday after conducting a record-breaking two-month deployment, announced the PLA’s official social media account China Military Bugle that day. “China’s Li…",
+      "url": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
+      "published_at": "2026-12-21T18:47:47Z",
+      "published_label": "21 Dec 2026 · 18:47Z",
+      "age_label": "1d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "china"
+      ],
+      "priority": 18,
+      "cluster_key": "chinese carrier liaoning wraps recordbreaking patrol"
+    },
+    {
       "id": "50f8834427e03103",
       "title": "Separating Real Security Risks from Hype in China’s Overseas Ports",
       "summary": "The reasons various parties fret about Chinese port involvement are numerous and many worries are sound, but some anxieties lack a strong factual or logical basis.",
@@ -1569,6 +1791,24 @@
       ],
       "priority": 0,
       "cluster_key": "a conversation with cameron stanley on ai and the next generation of war"
+    },
+    {
+      "id": "1f4e1bb8cb8ec6d1",
+      "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 21, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects th…",
+      "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+      "published_at": "2026-12-21T18:00:43Z",
+      "published_label": "21 Dec 2026 · 18:00Z",
+      "age_label": "1d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "us"
+      ],
+      "priority": 0,
+      "cluster_key": "usni news fleet and marine tracker dec 21 2026"
     },
     {
       "id": "a6caf97b938936c4",
@@ -1650,7 +1890,7 @@
       "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
       "published_at": "2026-12-21T09:00:07Z",
       "published_label": "21 Dec 2026 · 09:00Z",
-      "age_label": "1d ago",
+      "age_label": "2d ago",
       "source_id": "war-on-the-rocks",
       "source_name": "War on the Rocks",
       "source_kind": "rss",
@@ -1668,7 +1908,7 @@
       "url": "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/",
       "published_at": "2026-12-21T08:30:36Z",
       "published_label": "21 Dec 2026 · 08:30Z",
-      "age_label": "1d ago",
+      "age_label": "2d ago",
       "source_id": "war-on-the-rocks",
       "source_name": "War on the Rocks",
       "source_kind": "rss",
@@ -1686,7 +1926,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T07:25:04Z",
       "published_label": "21 Dec 2026 · 07:25Z",
-      "age_label": "1d ago",
+      "age_label": "2d ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -1704,7 +1944,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T05:06:46Z",
       "published_label": "21 Dec 2026 · 05:06Z",
-      "age_label": "1d ago",
+      "age_label": "2d ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -1722,7 +1962,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T04:56:57Z",
       "published_label": "21 Dec 2026 · 04:56Z",
-      "age_label": "1d ago",
+      "age_label": "2d ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -1740,7 +1980,7 @@
       "url": "https://thediplomat.com/2026/12/tragedy-in-chinakuri-coal-mine-exposes-injustices-already-shaping-indias-energy-transition/",
       "published_at": "2026-12-21T04:09:00Z",
       "published_label": "21 Dec 2026 · 04:09Z",
-      "age_label": "1d ago",
+      "age_label": "2d ago",
       "source_id": "diplomat",
       "source_name": "The Diplomat",
       "source_kind": "rss",
@@ -1759,7 +1999,7 @@
       "url": "https://thediplomat.com/2026/12/cricket-the-new-theater-of-the-india-pakistan-proxy-war/",
       "published_at": "2026-12-21T03:59:00Z",
       "published_label": "21 Dec 2026 · 03:59Z",
-      "age_label": "1d ago",
+      "age_label": "2d ago",
       "source_id": "diplomat",
       "source_name": "The Diplomat",
       "source_kind": "rss",
@@ -1859,24 +2099,6 @@
       ],
       "priority": 0,
       "cluster_key": "nothing lasts forever the conviction of sara duterte and the future of philippine politics"
-    },
-    {
-      "id": "fc99e4c884a96d5d",
-      "title": "US bluefin limits increase fourfold in Pacific",
-      "summary": "The National Oceanic and Atmospheric Administration (NOAA) said it was a hard-won catch limit increase, of 40-metric-tonnes of bluefin each year.",
-      "url": "https://www.rnz.co.nz/news/pacific/3292698/us-bluefin-limits-increase-fourfold-in-pacific",
-      "published_at": "2026-12-20T22:19:33Z",
-      "published_label": "20 Dec 2026 · 22:19Z",
-      "age_label": "2d ago",
-      "source_id": "rnz-pacific",
-      "source_name": "RNZ Pacific",
-      "source_kind": "rss",
-      "category": "nz-pacific",
-      "regions": [
-        "pacific"
-      ],
-      "priority": 0,
-      "cluster_key": "us bluefin limits increase fourfold in pacific"
     },
     {
       "id": "b337dfc89b4b3871",
@@ -2044,6 +2266,24 @@
       "cluster_key": "activist joshua wong was jailed for 10 years his friends say hes worried theyll forget him"
     },
     {
+      "id": "9a82be95a50b2fe0",
+      "title": "‘Fulfill the Demands of Our Country’",
+      "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S. forc…",
+      "url": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
+      "published_at": "2026-12-18T22:43:12Z",
+      "published_label": "18 Dec 2026 · 22:43Z",
+      "age_label": "4d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "us"
+      ],
+      "priority": 0,
+      "cluster_key": "fulfill the demands of our country"
+    },
+    {
       "id": "1afafca3faa50419",
       "title": "2026 Closes with Summits, Ceasefires, and Risks",
       "summary": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait…",
@@ -2065,6 +2305,81 @@
       ],
       "priority": 0,
       "cluster_key": "2026 closes with summits ceasefires and risks"
+    },
+    {
+      "id": "88c8b9bc075031f2",
+      "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
+      "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic’s Marauder MUSV departed the Port of Charleston on Tuesday for the maritime sustainment mission in the Army’s…",
+      "url": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
+      "published_at": "2026-12-18T19:50:53Z",
+      "published_label": "18 Dec 2026 · 19:50Z",
+      "age_label": "4d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "us"
+      ],
+      "priority": 0,
+      "cluster_key": "us army deploys saronic marauder usv for maritime logistics test"
+    },
+    {
+      "id": "4f03e624d5e17429",
+      "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
+      "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport News Shipbuilding division in Virginia handed over the newest attack sub. The delivery follows builder’s trials e…",
+      "url": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
+      "published_at": "2026-12-18T18:46:45Z",
+      "published_label": "18 Dec 2026 · 18:46Z",
+      "age_label": "4d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "us"
+      ],
+      "priority": 0,
+      "cluster_key": "attack boat arkansas delivers to navy amphib harrisburg completes acceptance trails"
+    },
+    {
+      "id": "9adc27670c7b7cb2",
+      "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
+      "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East. Aircraft carrie…",
+      "url": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
+      "published_at": "2026-12-18T17:33:02Z",
+      "published_label": "18 Dec 2026 · 17:33Z",
+      "age_label": "4d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "pacific",
+        "japan",
+        "middle-east",
+        "us"
+      ],
+      "priority": 0,
+      "cluster_key": "usni news western pacific pulse dec 18 2026"
+    },
+    {
+      "id": "10c5bc953c837901",
+      "title": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
+      "summary": "Fincantieri Marine Group will build four McClung-class Landing Ship Mediums as part of a $1.2 billion deal with vessel construction manager TOTE Services, both companies announced on Friday morning. Under the deal, Fincantieri Marinette Marine shipyard in Wisconsin “will build t…",
+      "url": "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal",
+      "published_at": "2026-12-18T13:26:08Z",
+      "published_label": "18 Dec 2026 · 13:26Z",
+      "age_label": "4d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 0,
+      "cluster_key": "fincantieri marine group awarded 4 landing ship mediums in 12b deal"
     },
     {
       "id": "74ba1dac0aa0f1e5",
@@ -2091,7 +2406,7 @@
       "url": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
       "published_at": "2026-12-18T08:30:12Z",
       "published_label": "18 Dec 2026 · 08:30Z",
-      "age_label": "4d ago",
+      "age_label": "5d ago",
       "source_id": "war-on-the-rocks",
       "source_name": "War on the Rocks",
       "source_kind": "rss",
@@ -2110,7 +2425,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T08:12:12Z",
       "published_label": "18 Dec 2026 · 08:12Z",
-      "age_label": "4d ago",
+      "age_label": "5d ago",
       "source_id": "bbc-asia",
       "source_name": "BBC Asia",
       "source_kind": "rss",
@@ -2175,6 +2490,42 @@
       ],
       "priority": 0,
       "cluster_key": "philippines and vietnam move closer on defence but not in step"
+    },
+    {
+      "id": "a2230a008ccf77b3",
+      "title": "Amphib USS Arlington in HII Newport News Dry Dock for Unplanned Repair",
+      "summary": "An amphibious warship set to deploy in the next few months is in a Newport News, Va., dry dock for an unplanned repair, USNI News has learned. USS Arlington (LPD-24) entered Dry Dock #2 at HII Newport News Shipbuilding, Va., on Thursday after being escorted by tugs from Naval St…",
+      "url": "https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair",
+      "published_at": "2026-12-17T22:13:39Z",
+      "published_label": "17 Dec 2026 · 22:13Z",
+      "age_label": "5d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "se-asia"
+      ],
+      "priority": 0,
+      "cluster_key": "amphib uss arlington in hii newport news dry dock for unplanned repair"
+    },
+    {
+      "id": "856ba42d71621cba",
+      "title": "PLAN’s New Carrier Air Wing Puts on Show for Beijing",
+      "summary": "Beijing flexed the aircraft that will compose its future carrier air wings at the country’s largest air show last week as the Chinese Navy works to rapidly expand and modernize its naval aviation capabilities. From Dec. 7 to Sunday, China’s defense industrial base and armed forc…",
+      "url": "https://news.usni.org/2026/12/17/plans-new-carrier-air-wing-puts-on-show-for-beijing",
+      "published_at": "2026-12-17T21:41:47Z",
+      "published_label": "17 Dec 2026 · 21:41Z",
+      "age_label": "5d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "china"
+      ],
+      "priority": 0,
+      "cluster_key": "plans new carrier air wing puts on show for beijing"
     },
     {
       "id": "0d70a53bd74a41c1",
@@ -2251,6 +2602,24 @@
       "cluster_key": "judge trump admin cannot tie security grants to electionrule changes"
     },
     {
+      "id": "df08d193f0bd7fe4",
+      "title": "MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs",
+      "summary": "Tankers built or repaired in countries under an arms embargo will no longer be eligible for use by the U.S. Transportation Command in times of armed conflict or national emergencies, the Maritime Administration announced on Monday. Ships constructed in a country or by entities u…",
+      "url": "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs",
+      "published_at": "2026-12-17T18:14:32Z",
+      "published_label": "17 Dec 2026 · 18:14Z",
+      "age_label": "5d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "us"
+      ],
+      "priority": 0,
+      "cluster_key": "marad excludes tankers built repaired in countries under arms embargoes from its programs"
+    },
+    {
       "id": "bbfd77180ea14aa5",
       "title": "When politics fails, South Asians still turn up the music",
       "summary": "Official ties are fraying, but an appetite for each other’s film and television endures across India, Pakistan and Bangladesh.",
@@ -2267,6 +2636,24 @@
       ],
       "priority": 0,
       "cluster_key": "when politics fails south asians still turn up the music"
+    },
+    {
+      "id": "112b1fb2892b0eb6",
+      "title": "Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Command",
+      "summary": "The following are Lt. Gen. David Miller Jr.’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Miller to be the commander of U.S. Space Command. From the Report The hearing saw testimony from Miller, who serves…",
+      "url": "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command",
+      "published_at": "2026-12-17T15:20:45Z",
+      "published_label": "17 Dec 2026 · 15:20Z",
+      "age_label": "5d ago",
+      "source_id": "usni",
+      "source_name": "USNI News",
+      "source_kind": "rss",
+      "category": "apac-security",
+      "regions": [
+        "us"
+      ],
+      "priority": 0,
+      "cluster_key": "opening remarks from lt gen david miller to lead us space command"
     },
     {
       "id": "e19da07d4801d6e6",
@@ -2491,7 +2878,7 @@
       "url": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
       "published_at": "2026-12-17T09:00:12Z",
       "published_label": "17 Dec 2026 · 09:00Z",
-      "age_label": "5d ago",
+      "age_label": "6d ago",
       "source_id": "war-on-the-rocks",
       "source_name": "War on the Rocks",
       "source_kind": "rss",
@@ -2509,7 +2896,7 @@
       "url": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
       "published_at": "2026-12-17T08:30:43Z",
       "published_label": "17 Dec 2026 · 08:30Z",
-      "age_label": "5d ago",
+      "age_label": "6d ago",
       "source_id": "war-on-the-rocks",
       "source_name": "War on the Rocks",
       "source_kind": "rss",
@@ -2528,7 +2915,7 @@
       "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
       "published_at": "2026-12-17T07:05:32Z",
       "published_label": "17 Dec 2026 · 07:05Z",
-      "age_label": "5d ago",
+      "age_label": "6d ago",
       "source_id": "defense-one",
       "source_name": "Defense One",
       "source_kind": "rss",
@@ -2692,7 +3079,7 @@
       "url": "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
       "published_at": "2026-12-16T09:00:06Z",
       "published_label": "16 Dec 2026 · 09:00Z",
-      "age_label": "6d ago",
+      "age_label": "16 Dec 2026 · 09:00Z",
       "source_id": "war-on-the-rocks",
       "source_name": "War on the Rocks",
       "source_kind": "rss",
@@ -2702,399 +3089,19 @@
       ],
       "priority": 0,
       "cluster_key": "thirty days not years shortening workforce training pipelines"
-    },
-    {
-      "id": "2a3d8b469db38698",
-      "title": "How Sudan’s Conflict Explains the World",
-      "summary": "A casual observer may be taken aback by the geopolitical contradictions at play in Sudan. A world that many in the global north see organized into somewhat blurred yet still visible geopolitical blocs of power is turned on its head when it comes to the deadliest conflict in the…",
-      "url": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
-      "published_at": "2026-12-16T08:30:46Z",
-      "published_label": "16 Dec 2026 · 08:30Z",
-      "age_label": "6d ago",
-      "source_id": "war-on-the-rocks",
-      "source_name": "War on the Rocks",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "africa"
-      ],
-      "priority": 0,
-      "cluster_key": "how sudans conflict explains the world"
-    },
-    {
-      "id": "473a2c2c8ffcf97c",
-      "title": "On AI, Australia must punch up, not just above",
-      "summary": "The embassy in Washington has the access and the AI leverage to turn G20 talk on guardrails into US law.",
-      "url": "https://www.lowyinstitute.org/the-interpreter/on-ai-australia-must-punch-up-not-just-above",
-      "published_at": "2026-12-16T06:41:00Z",
-      "published_label": "16 Dec 2026 · 06:41Z",
-      "age_label": "6d ago",
-      "source_id": "lowy-interpreter",
-      "source_name": "Lowy Interpreter",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "australia",
-        "us"
-      ],
-      "priority": 0,
-      "cluster_key": "on ai australia must punch up not just above"
-    },
-    {
-      "id": "5677a33fb9d0f43d",
-      "title": "General Atomics bets $600M to restart Reaper fleet production",
-      "summary": "The Air Force is speeding up the search for a more expendable long-range drone to replace the Reaper, a competition that GA is also in.",
-      "url": "https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/",
-      "published_at": "2026-12-16T03:58:03Z",
-      "published_label": "16 Dec 2026 · 03:58Z",
-      "age_label": "6d ago",
-      "source_id": "defense-one",
-      "source_name": "Defense One",
-      "source_kind": "rss",
-      "category": "global",
-      "regions": [
-        "global"
-      ],
-      "priority": 0,
-      "cluster_key": "general atomics bets 600m to restart reaper fleet production"
-    },
-    {
-      "id": "62ccf2cbaed988db",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusi…",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published_at": "2026-12-16T03:00:29Z",
-      "published_label": "16 Dec 2026 · 03:00Z",
-      "age_label": "16 Dec 2026 · 03:00Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "us"
-      ],
-      "priority": 12,
-      "cluster_key": "ai attack tools are making margin calls on tech debt"
-    },
-    {
-      "id": "05f29938873ce494",
-      "title": "Afghanistan: a remittance economy on the brink",
-      "summary": "Afghans abroad are the only thing keeping their country afloat, even as more of them are being sent home.",
-      "url": "https://www.lowyinstitute.org/the-interpreter/afghanistan-a-remittance-economy-on-the-brink",
-      "published_at": "2026-12-16T03:00:00Z",
-      "published_label": "16 Dec 2026 · 03:00Z",
-      "age_label": "16 Dec 2026 · 03:00Z",
-      "source_id": "lowy-interpreter",
-      "source_name": "Lowy Interpreter",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "se-asia"
-      ],
-      "priority": 0,
-      "cluster_key": "afghanistan a remittance economy on the brink"
-    },
-    {
-      "id": "b4ea46f62e1dc242",
-      "title": "How Southeast Asia can make US–China cooperation work",
-      "summary": "Practical cooperation need not wait for a thaw in great-power relations.",
-      "url": "https://www.lowyinstitute.org/the-interpreter/how-southeast-asia-can-make-us-china-cooperation-work",
-      "published_at": "2026-12-16T01:00:00Z",
-      "published_label": "16 Dec 2026 · 01:00Z",
-      "age_label": "16 Dec 2026 · 01:00Z",
-      "source_id": "lowy-interpreter",
-      "source_name": "Lowy Interpreter",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 0,
-      "cluster_key": "how southeast asia can make uschina cooperation work"
-    },
-    {
-      "id": "7cdc994f44c728aa",
-      "title": "Army cuts red tape to speed up international arms deals",
-      "summary": "Auditing the service’s foreign military sales processes led to faster agreement timelines, Brent Ingraham, the Army’s acquisition executive, told Defense One.",
-      "url": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/",
-      "published_at": "2026-12-16T00:28:25Z",
-      "published_label": "16 Dec 2026 · 00:28Z",
-      "age_label": "16 Dec 2026 · 00:28Z",
-      "source_id": "defense-one",
-      "source_name": "Defense One",
-      "source_kind": "rss",
-      "category": "global",
-      "regions": [
-        "global"
-      ],
-      "priority": 0,
-      "cluster_key": "army cuts red tape to speed up international arms deals"
-    },
-    {
-      "id": "b76cd74894d40bee",
-      "title": "Asia capability risks becoming merely a government slogan",
-      "summary": "Australia’s challenge is not just to establish national consensus on Asia capability but to ensure the meaning of this term survives implementation.",
-      "url": "https://www.lowyinstitute.org/the-interpreter/asia-capability-risks-becoming-merely-a-government-slogan",
-      "published_at": "2026-12-15T23:00:00Z",
-      "published_label": "15 Dec 2026 · 23:00Z",
-      "age_label": "15 Dec 2026 · 23:00Z",
-      "source_id": "lowy-interpreter",
-      "source_name": "Lowy Interpreter",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "australia"
-      ],
-      "priority": 0,
-      "cluster_key": "asia capability risks becoming merely a government slogan"
-    },
-    {
-      "id": "4e8799110f3b6ed2",
-      "title": "Realists at Odds: The Greatest Family Feud in International Affairs",
-      "summary": "Realism is one of the richest intellectual traditions in international affairs, but its meaning has become increasingly contested. What does it mean to be a realist today? And what, if anything, does realism actually prescribe for American foreign policy? Rebecca Lissner (CFR),…",
-      "url": "https://warontherocks.com/realists-at-odds-the-greatest-family-feud-in-international-affairs/",
-      "published_at": "2026-12-15T21:05:50Z",
-      "published_label": "15 Dec 2026 · 21:05Z",
-      "age_label": "15 Dec 2026 · 21:05Z",
-      "source_id": "war-on-the-rocks",
-      "source_name": "War on the Rocks",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "us"
-      ],
-      "priority": 0,
-      "cluster_key": "realists at odds the greatest family feud in international affairs"
-    },
-    {
-      "id": "7efd553d873a89a7",
-      "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
-      "summary": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce large forces in the first island chain during a war…",
-      "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
-      "published_at": "2026-12-15T18:30:31Z",
-      "published_label": "15 Dec 2026 · 18:30Z",
-      "age_label": "15 Dec 2026 · 18:30Z",
-      "source_id": "war-on-the-rocks",
-      "source_name": "War on the Rocks",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "middle-east",
-        "us"
-      ],
-      "priority": 0,
-      "cluster_key": "stretched thin iran readiness and the first island chain"
-    },
-    {
-      "id": "308c4ca883f8e617",
-      "title": "DHS hunts aging encryption as AI advances rattle officials",
-      "summary": "The Office of Intelligence and Analysis is asking vendors to help it find vulnerable cryptography and prep for quantum-resistant upgrades.",
-      "url": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
-      "published_at": "2026-12-15T16:00:00Z",
-      "published_label": "15 Dec 2026 · 16:00Z",
-      "age_label": "15 Dec 2026 · 16:00Z",
-      "source_id": "defense-one",
-      "source_name": "Defense One",
-      "source_kind": "rss",
-      "category": "global",
-      "regions": [
-        "global"
-      ],
-      "priority": 0,
-      "cluster_key": "dhs hunts aging encryption as ai advances rattle officials"
-    },
-    {
-      "id": "1e6be347206b61b3",
-      "title": "The customs clue to China’s opaque foreign aid delivery",
-      "summary": "An unusual co-authored report and an overlooked customs code give outsiders a deeper insight into China’s aid spending.",
-      "url": "https://www.lowyinstitute.org/the-interpreter/the-customs-clue-to-china-s-opaque-foreign-aid-delivery",
-      "published_at": "2026-12-15T16:00:00Z",
-      "published_label": "15 Dec 2026 · 16:00Z",
-      "age_label": "15 Dec 2026 · 16:00Z",
-      "source_id": "lowy-interpreter",
-      "source_name": "Lowy Interpreter",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "china"
-      ],
-      "priority": 0,
-      "cluster_key": "the customs clue to chinas opaque foreign aid delivery"
-    },
-    {
-      "id": "9fbeadf12364e04d",
-      "title": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
-      "summary": "Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a “free and active” (bebas aktif) Indones…",
-      "url": "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/",
-      "published_at": "2026-12-15T08:30:22Z",
-      "published_label": "15 Dec 2026 · 08:30Z",
-      "age_label": "15 Dec 2026 · 08:30Z",
-      "source_id": "war-on-the-rocks",
-      "source_name": "War on the Rocks",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "se-asia"
-      ],
-      "priority": 0,
-      "cluster_key": "under prabowo indonesias foreign policy is failing"
-    },
-    {
-      "id": "31da1aa4f39630f4",
-      "title": "Germany and the AfD: When the firewall collapses",
-      "summary": "Saxony-Anhalt shows the far right can now win power in Germany, with lessons to be absorbed the world over.",
-      "url": "https://www.lowyinstitute.org/the-interpreter/germany-and-the-afd-when-the-firewall-collapses",
-      "published_at": "2026-12-15T02:00:00Z",
-      "published_label": "15 Dec 2026 · 02:00Z",
-      "age_label": "15 Dec 2026 · 02:00Z",
-      "source_id": "lowy-interpreter",
-      "source_name": "Lowy Interpreter",
-      "source_kind": "rss",
-      "category": "apac-security",
-      "regions": [
-        "se-asia"
-      ],
-      "priority": 0,
-      "cluster_key": "germany and the afd when the firewall collapses"
-    },
-    {
-      "id": "61085b8f2bde1226",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- current…",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "published_at": "2026-12-11T13:07:34Z",
-      "published_label": "11 Dec 2026 · 13:07Z",
-      "age_label": "11 Dec 2026 · 13:07Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "russia"
-      ],
-      "priority": 30,
-      "cluster_key": "sanctioned exchange cryptomus rebrands embraces botnet model"
-    },
-    {
-      "id": "3440575efec72d99",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read…",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "published_at": "2026-12-09T00:42:14Z",
-      "published_label": "09 Dec 2026 · 00:42Z",
-      "age_label": "09 Dec 2026 · 00:42Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "global"
-      ],
-      "priority": 48,
-      "cluster_key": "microsoft patches 1300 flaws warns of exchange zeroday"
-    },
-    {
-      "id": "95f1e74bc9b24977",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States…",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "published_at": "2026-12-02T15:17:48Z",
-      "published_label": "02 Dec 2026 · 15:17Z",
-      "age_label": "02 Dec 2026 · 15:17Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "us"
-      ],
-      "priority": 12,
-      "cluster_key": "lawmakers probe data security at id verification firms"
-    },
-    {
-      "id": "9f7befe3cfcaeae4",
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply…",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "published_at": "2026-11-21T00:36:39Z",
-      "published_label": "21 Nov 2026 · 00:36Z",
-      "age_label": "21 Nov 2026 · 00:36Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "global"
-      ],
-      "priority": 12,
-      "cluster_key": "cto of ransomwarehelp indicted for wire fraud"
-    },
-    {
-      "id": "52fdb00666ed7845",
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the…",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "published_at": "2026-11-18T02:52:04Z",
-      "published_label": "18 Nov 2026 · 02:52Z",
-      "age_label": "18 Nov 2026 · 02:52Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "global"
-      ],
-      "priority": 12,
-      "cluster_key": "attackers used optimizely to ab test malware on top websites"
-    },
-    {
-      "id": "fa4eced430ec5a85",
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a f…",
-      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "published_at": "2026-11-11T18:06:01Z",
-      "published_label": "11 Nov 2026 · 18:06Z",
-      "age_label": "11 Nov 2026 · 18:06Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "russia"
-      ],
-      "priority": 12,
-      "cluster_key": "who runs the ransomware group qilin"
-    },
-    {
-      "id": "a463b2b54ab82995",
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and c…",
-      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "published_at": "2026-11-10T21:55:03Z",
-      "published_label": "10 Nov 2026 · 21:55Z",
-      "age_label": "10 Nov 2026 · 21:55Z",
-      "source_id": "krebs",
-      "source_name": "Krebs on Security",
-      "source_kind": "rss",
-      "category": "cyber",
-      "regions": [
-        "global"
-      ],
-      "priority": 48,
-      "cluster_key": "microsoft fixes nearly 1100 security vulnerabilities"
     }
   ],
   "trends": [
     {
-      "term": "china",
-      "count": 11
-    },
-    {
-      "term": "japan",
+      "term": "2026",
       "count": 7
     },
     {
-      "term": "security",
+      "term": "china",
+      "count": 7
+    },
+    {
+      "term": "japan",
       "count": 7
     },
     {
@@ -3103,27 +3110,27 @@
     },
     {
       "term": "army",
+      "count": 6
+    },
+    {
+      "term": "auckland",
       "count": 5
     },
     {
-      "term": "chinese",
+      "term": "cases",
       "count": 5
     },
     {
-      "term": "first",
+      "term": "security",
       "count": 5
     },
     {
-      "term": "million",
-      "count": 5
+      "term": "adds",
+      "count": 4
     },
     {
-      "term": "vulnerabilities",
-      "count": 5
-    },
-    {
-      "term": "years",
-      "count": 5
+      "term": "alleged",
+      "count": 4
     }
   ]
 }
